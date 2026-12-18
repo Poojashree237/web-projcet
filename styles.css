@@ -1,0 +1,14 @@
+
+.coloring{
+  color: hsl(61, 100%, 55%);
+}
+body
+{
+  background-color:rgb(185, 9, 9)
+  
+}
+img{
+ border-style:solid;
+ border-width:50;
+
+}
